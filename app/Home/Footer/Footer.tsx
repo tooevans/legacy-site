@@ -59,7 +59,7 @@ const Footer = () => {
                         </li>
                         <li className='flex items-center'>
                             <FaEnvelope className='mr-2' />
-                            info@example@gmail.com
+                            afyalegacy2026@gmail.com
                         </li>
                     </ul>
                 </div>
