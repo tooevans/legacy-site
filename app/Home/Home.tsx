@@ -35,9 +35,9 @@ const Home = () => {
       <WhyChoose />
       <Analytics />
       <Feature />
-      <Review />
-      <Price />
-      <Offer />
+      {/* <Review /> */}
+      {/* <Price /> */}
+      {/* <Offer /> */}
       <Footer />
     </div>
   )

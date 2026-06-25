@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 
+
 interface IConsultations {
     $id: string;
     complains: string;
@@ -19,29 +20,29 @@ export function RecordsForm() {
 
 
     const [consultation, setConsultation] = useState<IConsultations[]>();
-          const [isLoading, setIsLoading] = useState(true);
-          const [error, setError] = useState<string | null>(null)
-      
-          useEffect(() => {
-              const fetchConsultation = async () => {
-                  setIsLoading(true);
-                  try {
-                      const response = await fetch('/api/consultation');
-                      if (!response.ok) {
-                          throw new Error('Failed to fetch consultation')
-                      }
-                      const data = await response.json()
-                      setConsultation(data)
-                  } catch (error) {
-                      console.log("Error: ", error)
-                      setError('Failed to load consultation. Please try again') 
-                  } finally {
-                      setIsLoading(false);
-                  }
-              };
-      
-              fetchConsultation();
-          }, []);
+        const [isLoading, setIsLoading] = useState(true);
+        const [error, setError] = useState<string | null>(null)
+    
+        useEffect(() => {
+            const fetchConsultation = async () => {
+                setIsLoading(true);
+                try {
+                    const response = await fetch('/api/consultation');
+                    if (!response.ok) {
+                        throw new Error('Failed to fetch consultation')
+                    }
+                    const data = await response.json()
+                    setConsultation(data)
+                } catch (error) {
+                    console.log("Error: ", error)
+                    setError('Failed to load consultation. Please try again') 
+                } finally {
+                    setIsLoading(false);
+                }
+            };
+    
+            fetchConsultation();
+        }, []);
 
     return(
         <div className="max-w-3xl mx-auto text-slate-800">
@@ -74,7 +75,7 @@ export function RecordsForm() {
                                     <div>Prescription: {consultation.medications} </div>
                                     
                                 </div>
-                                <div></div>
+                                
 
                             </div>
                         ))

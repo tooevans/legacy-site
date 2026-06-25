@@ -49,7 +49,9 @@ const Analytics = () => {
                 </ul>
                 <button className='mt-8 px-8 py-3 bg-gray-100 text-gray-500 font-semibold 
                 rounded-full hover:bg-blue-800 transition-all duration-200 hover:text-white'>
-                    Explore More &rarr;
+
+                    <a href='https://legacy-dashboard-three.vercel.app/'>Explore More &rarr;</a>
+                    
                 </button>
             </div>
         </div>

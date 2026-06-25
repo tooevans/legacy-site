@@ -22,7 +22,7 @@ export const navLinks = [
     },
     {
         id:6,
-        url: 'signin',
+        url: 'https://legacy-dashboard-three.vercel.app/',
         label: 'Doctors Lounge',
     },
     /* {

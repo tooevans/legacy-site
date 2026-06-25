@@ -62,7 +62,8 @@ const NavB = ({openNav}:Props) => {
                         className="md:px-8 md:py-2.5 px-6 py-2 text-white font-semibold text-base
                         bg-blue-700 hover:bg-blue-900 transition-all duration-200 rounded-full"
                     >
-                        Join Us
+                        <a href="https://legacy-dashboard-three.vercel.app/">Join Us</a>
+                        
                     </button>
                     
                     {/* Menu */}

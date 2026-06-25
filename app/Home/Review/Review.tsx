@@ -38,9 +38,8 @@ const Review = () => {
                 responsive={responsive}
                 showDots
             >
-                <ReviewCard name='Evasn' image='/images/users.png'/>
-                <ReviewCard name='Evasn' image='/images/users.png'/>
-                <ReviewCard name='Evasn' image='/images/users.png'/>
+                <ReviewCard name='Evans' image='/images/users.png'/>
+                
             </Carousel>
         </div>
     </div>

@@ -5,6 +5,7 @@ type Props = {
     title: string;
     image: string;
     linkText: string;
+    
 }
 
 const WhyChooseCard = ({image,title,linkText}:Props) => {
@@ -25,7 +26,8 @@ const WhyChooseCard = ({image,title,linkText}:Props) => {
         </p>
         <p className='text-center font-semibold text-blue-900 hover:text-blue-950
         transition-all duration-200 cursor-pointer'>
-            {linkText} &#8594;
+            {/* {linkText} &#8594; */}
+            <a href='https://legacy-dashboard-three.vercel.app/'>{linkText} &#8594; </a>
         </p>
     </div>
   )

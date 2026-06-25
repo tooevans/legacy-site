@@ -18,18 +18,16 @@ const ReviewCard = ({image, name}: Props) => {
             <div className='col-span-3 order-2 lg:order-1'>
                 <p className='mt-8 text-sm sm:text-base md:text-lg font-medium leading-[1.5rem]
                 sm:leading-[1.8rem] md:leading-[2.5rem]'>
-                    Lorem ipsum dolor sit amet consectetur.
+                    
                 </p>
                 <div className='flex items-center mt-6'>
-                    <FaStar className='text-yellow-400 w-6 h-6' />
-                    <FaStar className='text-yellow-400 w-6 h-6' />
-                    <FaStar className='text-yellow-400 w-6 h-6' />
-                    <FaStar className='text-yellow-400 w-6 h-6' />
-                    <FaStar className='text-yellow-400 w-6 h-6' />
+
+                    {/* <FaStar className='text-yellow-400 w-6 h-6' /> */}
+                   
                 </div>
                 <h1 className='text-xl font-semibold mt-8'>{name}</h1>
                 <p className='mt-2 text-lg text-gray-500 font-medium mb-6'>
-                    Dr. Test
+                    
                 </p>
             </div>
             {/* Image */}
